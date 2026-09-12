@@ -1,0 +1,4 @@
+[project]
+name = "ai-business-decision-engine"
+version = "0.1.0"
+description = "Product demand forecasting and business decision support."
