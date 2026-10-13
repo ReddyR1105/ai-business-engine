@@ -3,7 +3,7 @@ name = "ai-business-decision-engine"
 version = "0.1.0"
 description = "Product demand forecasting and business decision support."
 requires-python = ">=3.10"
-dependencies = ["pandas>=2.2,<4"]
+dependencies = ["pandas>=2.2,<4", "torch>=2.2,<3", "streamlit>=1.65,<2"]
 
 [build-system]
 requires = ["setuptools>=68"]
