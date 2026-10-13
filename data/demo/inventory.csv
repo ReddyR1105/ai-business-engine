@@ -1,0 +1,3 @@
+product_id,current_stock,unit_cost,safety_stock,incoming_stock
+PRODUCT_A,10,7.8,5,0
+PRODUCT_B,45,4.875,8,5
